@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08132d">
+<title>Для самой любимой ♡</title>
+<style>
+:root{--ink:#eaf1ff;--muted:#c1d0eb;--line:#ffffff24;--glass:#ffffff0b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:Georgia,"Times New Roman",serif;background:radial-gradient(ellipse at 50% 0%,#1a3264 0%,#0b1836 45%,#040a19 100%);min-height:100vh;overflow-x:hidden}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;box-shadow:0 0 8px 2px #b8d5ff;animation:twinkle var(--dur) ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.15;transform:scale(.7)}to{opacity:1;transform:scale(1.5)}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes float{0%{transform:translateY(0);opacity:0}15%{opacity:.8}100%{transform:translateY(-120px);opacity:0}}
+main{position:relative;z-index:1;width:min(760px,100%);margin:auto;padding:28px 20px 65px;text-align:center}
+.kicker{font:11px/1.5 system-ui,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#abc5ef}
+.moon{font-size:58px;margin:35px 0 18px;filter:drop-shadow(0 0 22px #c5dcff)}
+h1{font-size:clamp(39px,8vw,72px);font-weight:400;line-height:1.13;margin:18px 0;color:#fff;text-shadow:0 0 30px #9dbbff65}
+h1 span,.glow{color:#d8c6fa;text-shadow:0 0 20px #bda1ff80}
+.lead{font-size:17px;line-height:1.9;color:var(--muted);max-width:570px;margin:0 auto}
+.divider{width:70px;height:1px;background:#b8d0fa88;margin:32px auto}
+
+
+
+.card{margin:22px 0;padding:30px 25px;border:1px solid var(--line);border-radius:22px;background:var(--glass);backdrop-filter:blur(10px);box-shadow:0 15px 45px #0002;animation:rise .9s both}
+.card h2{font-size:29px;font-weight:400;color:#e1eaff;margin:0 0 16px}
+.card p{font-size:16px;line-height:2;color:#cbd8ed;margin:12px 0}
+.icon{font-size:30px;margin-bottom:12px}
+.note{display:none}
+.note.open{display:block;animation:rise .8s ease}
+.final{padding:50px 10px 10px}
+.final h2{font-size:clamp(27px,6vw,42px);font-weight:400;line-height:1.5}
+footer{font:10px system-ui;letter-spacing:2px;color:#91a9d0;margin-top:45px}
+.heart{position:fixed;z-index:3;pointer-events:none;color:#d9c8ff;animation:float 3.5s ease-out forwards}
+@media(max-width:480px){main{padding-left:15px;padding-right:15px}.card{padding:25px 19px}.lead{font-size:15px}}
+</style>
+</head>
+<body>
+<div id="stars" aria-hidden="true"></div>
+<main>
+  <div class="kicker">маленькая вселенная, созданная для тебя</div>
+  <div class="moon" aria-hidden="true">☾</div>
+  <div class="kicker">✧ МОЕЙ ЛЮБИМОЙ ✧</div>
+  <h1>Ты - моё<br><span>самое дорогое</span></h1>
+  <p class="lead">Среди миллиардов звёзд есть одна, которая светит для меня ярче всех. И это ты, любимая.</p>
+  <div class="divider"></div>
+
+  <section class="card">
+    <div class="icon">♡</div>
+    <h2>Ты особенная</h2>
+    <p>Мне дороги твоя улыбка, твой голос, твои слова и даже самые маленькие привычки. В тебе есть столько прекрасного, что порой невозможно подобрать слова, чтобы всё это описать.</p>
+    <p>Мне нравится узнавать тебя снова и снова, слушать тебя, проводить с тобой время и просто знать, что ты есть в моей жизни.</p>
+  </section>
+
+  <section class="card">
+    <div class="icon">✧</div>
+    <h2>Ты - целый мир</h2>
+    <p>Когда я думаю о тебе, внутри становится теплее. Мне хочется видеть твою улыбку, узнавать о твоих мечтах и делиться с тобой самыми обычными моментами.</p>
+    <p>Тебе не нужно быть идеальной, чтобы быть удивительной. Мне дорога именно ты - настоящая, со своим характером, мыслями, мечтами и маленьким миром внутри.</p>
+  </section>
+
+  <section class="card">
+    <div class="icon">🌙</div>
+    <h2>Если бы ты только знала...</h2>
+    <p>Как много ты для меня значишь. Как сильно я ценю каждое мгновение, проведённое с тобой. Как хочется, чтобы у тебя было больше поводов улыбаться и больше счастливых дней.</p>
+    <p>Ты занимаешь в моём сердце особенное место, и никто другой не сможет занять его вместо тебя.</p>
+  </section>
+
+  <div class="divider"></div>
+  <div class="kicker">НЕСКОЛЬКО СЛОВ ТОЛЬКО ДЛЯ ТЕБЯ</div>
+  <h2 style="font-size:29px;font-weight:400">Я кое-что здесь спрятал...</h2>
+  <p class="lead">Нажми на кнопку. Это маленькое послание - только твоё.</p>
+  <button id="letterButton" type="button" style="margin:22px 0">Открыть послание ♡</button>
+  <section class="card note" id="letter">
+    <div class="icon">💌</div>
+    <h2>Любимая...</h2>
+    <p>Я хочу, чтобы ты всегда помнила, насколько ты мне дорога.</p>
+    <p>Я люблю тебя не за что-то одно. Я люблю твой смех, твои мысли, твою нежность, твой характер и всё то, что делает тебя именно тобой.</p>
+    <p>Мне хочется быть рядом, поддерживать тебя, радоваться твоим успехам и создавать с тобой воспоминания, к которым мы будем возвращаться с улыбкой.</p>
+    <p>Спасибо, что ты есть в моей жизни. Я очень-очень тебя люблю.</p>
+    <p class="glow" style="font-size:25px">Ты - моя любимая звёздочка. ♡</p>
+  </section>
+
+  <section class="final">
+    <div style="font-size:34px;letter-spacing:9px;color:#dce8ff">✧ ♡ ✧</div>
+    <h2>Из всех чудес этой вселенной<br><span class="glow">я больше всего дорожу тобой.</span></h2>
+    <p class="lead">Очень сильно тебя люблю, любимая.</p>
+  </section>
+  <footer>СОЗДАНО С ЛЮБОВЬЮ · ТОЛЬКО ДЛЯ ТЕБЯ</footer>
+</main>
+<script>
+(()=>{
+ const starField=document.getElementById('stars');let seed=37;
+ const rand=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+ for(let i=0;i<115;i++){const s=document.createElement('i');s.className='star';s.style.left=rand()*100+'%';s.style.top=rand()*100+'%';s.style.setProperty('--dur',(2+rand()*4)+'s');s.style.animationDelay=(-rand()*5)+'s';starField.appendChild(s)}
+ const letter=document.getElementById('letter'),letterButton=document.getElementById('letterButton');
+ letterButton.addEventListener('click',()=>{letter.classList.toggle('open');letterButton.textContent=letter.classList.contains('open')?'Закрыть послание ♡':'Открыть послание ♡';if(letter.classList.contains('open')){letter.scrollIntoView({behavior:'smooth',block:'center'});for(let i=0;i<15;i++){const h=document.createElement('span');h.className='heart';h.textContent=i%2?'♡':'✧';h.style.left=(15+rand()*70)+'%';h.style.top=(65+rand()*25)+'%';h.style.fontSize=(14+rand()*19)+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),3600)}}});
+})();
+</script>
+</body>
+</html>
